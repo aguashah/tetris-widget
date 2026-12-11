@@ -1,5 +1,5 @@
 // TETRIS//GRID — Tetris for Übersicht, same 230 × 314 panel as NOTE//PAD
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/tetris-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/tetris-widget).
 // No backend: the game runs entirely in the widget. Best score: ~/Library/Application Support/STUDYTERM/tetris-best
 //
 //   Click the board → play (keys only reach the widget while it has focus; clicking elsewhere pauses it).
