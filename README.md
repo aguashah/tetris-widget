@@ -1,5 +1,7 @@
 # ▦ TETRIS//GRID — Tetris on your desktop
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=tetris)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 Tetris in a 230 × 314 panel, themed like everything else. No backend: the game runs entirely in the widget.
